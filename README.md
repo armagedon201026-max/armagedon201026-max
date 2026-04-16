@@ -19,9 +19,9 @@ Desarrollador enfocado en crear soluciones de comercio electrónico innovadoras 
 - 📈 Ayudando a negocios a crecer digitalmente
 
 ### 📫 Conéctate conmigo:
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MEGA_TIENDA_)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mega_tienda_am_ov/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MEGA-TIENDA-AM-OV)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)]https://x.com/armando54372232
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]https://www.instagram.com/meg.atienda?igsh=MWtzcDdzMXAydHFoYQ==
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]https://youtube.com/@armandohenriquez7043?si=bSdIo6MujlMBnRrz
 
 ---
 *“Construyendo el futuro del retail digital, un compromiso a la vez.”*
