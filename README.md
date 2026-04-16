@@ -29,6 +29,8 @@ Desarrollador enfocado en crear soluciones de comercio electrónico innovadoras 
 <a href="https://youtube.com/@armandohenriquez7043?si=bSdlo6MujlMBnRrz" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
 </a>
-
+<a href="https://www.facebook.com/share/1DTwV3ERCT/" target="_blank">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
 ---
 *“Construyendo el futuro del retail digital, un compromiso a la vez.”*
